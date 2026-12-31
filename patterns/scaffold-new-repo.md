@@ -78,7 +78,7 @@ Important:
 - Do not write directly into the target repository.
 - Generate a separate named scaffold folder only.
 - The user will manually review the generated scaffold and decide what to copy.
-- Do not move on to project-specific logic yet - this is just Commit 3 in 
+- Do not move on to project-specific logic yet - this is just Commit 3 in
   the scaffolding process to learn to code like a team member.
 
 Process:
@@ -104,7 +104,7 @@ Process:
 
    REPO-commit-3-scaffold
 
-Do not rely on a hard-coded list of files. 
+Do not rely on a hard-coded list of files.
 Discover what belongs in the scaffold
 from the conventions source and the target manifest.
 
@@ -122,7 +122,7 @@ The zip must extract to a named review folder, not directly into the repository
 root. The user decides what, if anything, to copy into the actual repo.
 ```
 
-Extract with:
+The developer can extract with:
 
 ```shell
 # Windows

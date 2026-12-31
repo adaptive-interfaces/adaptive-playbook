@@ -1,5 +1,7 @@
 # adaptive-playbook
 
+Archived December 2026. No longer maintained.
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Markdown Lint](https://github.com/adaptive-interfaces/adaptive-playbook/actions/workflows/md-lint.yml/badge.svg?branch=main)](https://github.com/adaptive-interfaces/adaptive-playbook/actions/workflows/md-lint.yml)
 [![Check Links](https://github.com/adaptive-interfaces/adaptive-playbook/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/adaptive-interfaces/adaptive-playbook/actions/workflows/links.yml)
